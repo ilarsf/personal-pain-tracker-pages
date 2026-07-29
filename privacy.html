@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Personal Pain Tracker.">
+  <title>Privacy policy · Personal Pain Tracker</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17313a;
+      --muted: #53676e;
+      --paper: #ffffff;
+      --wash: #edf5f2;
+      --accent: #176b62;
+      --line: #c9d9d4;
+      --note: #f7fbf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 16px/1.68 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main, footer {
+      width: min(860px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+    nav {
+      padding: 24px 0 8px;
+    }
+    a { color: var(--accent); font-weight: 700; }
+    article {
+      margin: 14px 0 24px;
+      padding: clamp(24px, 6vw, 54px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: 0 12px 34px rgba(23, 49, 58, .07);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.08;
+      letter-spacing: -.025em;
+    }
+    h2 {
+      margin: 38px 0 8px;
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 8px 0 16px; padding-left: 1.25rem; }
+    li + li { margin-top: 7px; }
+    .meta { color: var(--muted); }
+    .notice {
+      margin: 26px 0;
+      padding: 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: var(--note);
+    }
+    code {
+      padding: .12em .35em;
+      border-radius: 4px;
+      background: #eef2f1;
+      font-size: .92em;
+    }
+    footer {
+      padding: 8px 0 44px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">← Personal Pain Tracker home</a></nav>
+    <article>
+      <p class="eyebrow">Privacy policy</p>
+      <h1>Personal Pain Tracker</h1>
+      <p class="meta">Version 1.0 · Effective July 29, 2026</p>
+
+      <div class="notice">
+        <strong>Operator and contact.</strong> The responsible operator for
+        this deployment is Lars. Privacy, access, export, deletion, and
+        security requests go to
+        <a href="mailto:supreme-aide-awry@duck.com">supreme-aide-awry@duck.com</a>.
+        Google may show the operator's Google Account as the User support email
+        on the OAuth consent screen; that account and the public contact above
+        are monitored by the same operator. Do not authorize the application
+        if the app identity, operator, or contact is unexpected.
+      </div>
+
+      <h2>1. Scope of this policy</h2>
+      <p>
+        Personal Pain Tracker is a self-hosted Google Workspace application.
+        It uses Google Forms, Sheets, Drive, and Apps Script; it does not operate
+        a separate application database. This policy covers the application
+        source and a deployment that links to this exact policy from its
+        homepage, Forms, and OAuth consent screen.
+      </p>
+      <p>
+        The source-code maintainer does not automatically receive entries,
+        files, authorization tokens, or Google account information. The
+        maintainer receives information only when a deployment owner
+        deliberately shares it for support or another stated purpose.
+      </p>
+
+      <h2>2. Information recorded</h2>
+      <p>The tracker can record:</p>
+      <ul>
+        <li>
+          daily submission time, 0–10 pain and interference ratings, personal
+          observations about activities or relief steps, selected lower-back or
+          buttock locations, and an optional short note;
+        </li>
+        <li>
+          episode submission time, current intensity, selected locations, and
+          an optional brief description of what happened just before;
+        </li>
+        <li>
+          calculated dates, averages, trends, counts, duplicate indicators,
+          tables, and chart values derived from those entries;
+        </li>
+        <li>
+          tracker configuration, including time zone, selected activity and
+          location labels, lifecycle state, policy URLs, and—only when the
+          optional email reminder is configured—the reminder address and hour;
+        </li>
+        <li>
+          technical identifiers for the tracker Sheet, Forms, folder, raw tabs,
+          schema versions, installer version, validation results, and Google
+          Apps Script triggers and executions.
+        </li>
+      </ul>
+      <p>
+        The symptom Forms are configured not to collect the respondent's email
+        address. That does not guarantee anonymity: Google, a managed-account
+        administrator, or the Form owner may still be able to identify an
+        account under Google or organization access settings. Free-text fields
+        can contain personal information if a respondent chooses to enter it.
+      </p>
+      <p>
+        Release 1.3 and later does not read or log the Google account email of
+        the person running setup. An upgraded tracker's older Setup Report may
+        still contain account-email values written by an earlier release. The
+        tracker owner should review and delete those legacy log values when they
+        are no longer needed.
+      </p>
+
+      <h2>3. How information is used</h2>
+      <p>
+        Information is used to record one person's pain experiences, calculate
+        understandable summaries, maintain and validate the tracker, troubleshoot
+        errors, and, if enabled, determine whether to send a routine daily
+        reminder. It is not used for advertising, sale, credit or employment
+        decisions, general-purpose AI model training, or automated clinical
+        decisions.
+      </p>
+      <p>
+        Research, clinical operations, product analytics, or any other
+        secondary use requires a separately reviewed notice, access model,
+        retention rule, and any consent or institutional approval that applies.
+      </p>
+
+      <h2>4. Google account access</h2>
+      <p>
+        Apps Script asks an owner or maintainer to authorize specific Google
+        services. It never receives or stores the person's Google password.
+        The current production manifest requests:
+      </p>
+      <ul>
+        <li>
+          Google Sheets access to create and maintain the tracker workbook and
+          read the daily response timestamps needed by an optional reminder;
+        </li>
+        <li>
+          Google Forms access to create, configure, inspect, and link the Daily
+          and Episode Forms;
+        </li>
+        <li>
+          Google Drive access to create the tracker folder, move the tracker
+          Sheet and Forms into it, inspect their parent and sharing state, and
+          restrict editor resharing where Google permits;
+        </li>
+        <li>
+          Apps Script trigger access to install or remove the optional daily
+          reminder; and
+        </li>
+        <li>
+          send-mail access to send that neutral reminder.
+        </li>
+      </ul>
+      <p>
+        The Drive permission is technically broad. The application code uses it
+        for the known tracker Sheet, generated Forms, and tracker folder; it
+        does not search, copy, or transmit unrelated Drive content. The
+        application does not request Gmail reading, Google Calendar, Google
+        profile, or account-email access and does not call third-party APIs.
+      </p>
+      <p>
+        Use and transfer of information received from Google APIs will adhere
+        to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including its Limited Use requirements.
+      </p>
+
+      <h2>5. Storage, access, and sharing</h2>
+      <p>
+        Data is stored in Google resources controlled by the tracker owner.
+        Access can include the owner, the tracked person, named editors or
+        viewers, intended Form respondents, managed-account administrators, and
+        people to whom the owner deliberately sends an export or backup. Google
+        processes the data as platform provider under the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+        and applicable account terms.
+      </p>
+      <p>
+        A folder, Sheet, each active or archived Form, backup, and export can
+        have separate permissions. A Restricted setting on one item does not
+        prove that every related item is restricted. Hidden tabs and protected
+        ranges help prevent accidental edits; they are not access-control
+        boundaries for a privileged editor.
+      </p>
+
+      <h2>6. Optional reminder</h2>
+      <p>
+        If enabled, a daily time trigger reads only the Daily Form response
+        timestamps needed to decide whether an entry exists for the current
+        local date. If none exists, Google sends a neutral email containing the
+        Daily Form link. The email does not contain pain scores, locations,
+        diagnoses, or notes. An episode entry does not suppress this reminder.
+        The recipient address remains in Config until the owner clears it.
+      </p>
+
+      <h2>7. Retention, export, and deletion</h2>
+      <p>
+        By default, records are retained while the tracker remains in active
+        use. The owner should review entries, archived Forms and tabs, backups,
+        and exports at least annually and delete copies that are no longer
+        needed. When the tracker is retired or a valid deletion request is
+        accepted, the operator should delete the active and archived tracker
+        resources and known backups within 30 days unless an identified legal,
+        research, or organizational retention rule requires longer.
+      </p>
+      <p>
+        The owner can export data from Google Sheets or through an account export
+        tool. Deleting a Form response, a Sheet row, a backup, or an export does
+        not necessarily delete the other copies. A complete deletion requires
+        reviewing the Forms, linked raw tabs, derived sheets, archived versions,
+        Drive Trash, backups, and exports. Managed organizations may retain data
+        under administrator, Vault, litigation-hold, or backup policies.
+      </p>
+      <p>
+        Removing the reminder trigger does not erase the configured reminder
+        email. Revoking OAuth access stops future script access but does not
+        delete files or responses already stored. These are separate actions.
+      </p>
+
+      <h2>8. Security</h2>
+      <p>
+        The application creates private items by default and checks for broad
+        link or domain sharing, but the owner must review named collaborators,
+        inherited organization access, Form responder settings, archived files,
+        and exports. Use trusted editors, two-step verification, current account
+        recovery options, device screen locks, and neutral filenames and
+        notification text. No storage system is risk-free.
+      </p>
+
+      <h2>9. Health and safety</h2>
+      <p>
+        This tracker records symptoms and personal observations. It does not
+        diagnose a condition, recommend treatment, replace professional medical
+        care, or send emergency alerts, and entries are not monitored in real
+        time. For sudden, severe, rapidly worsening, life-threatening, or
+        otherwise concerning symptoms, contact an appropriate healthcare
+        professional or local emergency service rather than waiting for the
+        tracker to be reviewed.
+      </p>
+      <p>
+        Use of Google Workspace does not by itself establish HIPAA, medical
+        device, research, employment, or other legal compliance. Those questions
+        depend on the operator, contracts, jurisdiction, intended use, account
+        configuration, access, retention, and institutional review.
+      </p>
+
+      <h2>10. Changes and questions</h2>
+      <p>
+        Material policy changes must be reflected by a new version and effective
+        date on this page, communicated by the deployment operator as
+        appropriate, and kept consistent with the OAuth consent screen. Send
+        privacy, access, correction, export, deletion, or security questions to
+        the monitored User support email shown for this deployment. Avoid
+        including detailed symptom information in ordinary support email unless
+        it is necessary.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    Personal Pain Tracker privacy policy · Version 1.0 · July 29, 2026
+  </footer>
+</body>
+</html>

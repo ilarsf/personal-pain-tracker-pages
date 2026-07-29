@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal Pain Tracker is a self-hosted Google Workspace tool for private daily check-ins and in-the-moment pain episode records.">
+  <title>Personal Pain Tracker</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17313a;
+      --muted: #53676e;
+      --paper: #ffffff;
+      --wash: #edf5f2;
+      --accent: #176b62;
+      --line: #c9d9d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 17px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main, footer {
+      width: min(920px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+    header {
+      padding: 76px 0 62px;
+      background: linear-gradient(145deg, #153f42, #176b62);
+      color: white;
+    }
+    header > div {
+      width: min(920px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #cde8df;
+      font-size: .82rem;
+      font-weight: 750;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2.25rem, 6vw, 4.4rem);
+      line-height: 1.04;
+      letter-spacing: -.035em;
+    }
+    header p {
+      max-width: 700px;
+      margin: 22px 0 0;
+      color: #effaf6;
+      font-size: 1.12rem;
+    }
+    main { padding: 42px 0 26px; }
+    .card {
+      margin: 0 0 22px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+      box-shadow: 0 12px 34px rgba(23, 49, 58, .07);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.35rem;
+      line-height: 1.25;
+    }
+    p { margin: 0 0 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 10px 0 0; padding-left: 1.25rem; }
+    li + li { margin-top: 7px; }
+    a { color: var(--accent); font-weight: 700; }
+    .action {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 16px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+    }
+    footer {
+      padding: 18px 0 46px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">Self-hosted Google Workspace tracker</p>
+      <h1>Personal Pain Tracker</h1>
+      <p>
+        A lightweight daily check-in and in-the-moment episode tracker that
+        helps one person notice patterns without pretending to diagnose causes.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>What the application does</h2>
+      <p>
+        Personal Pain Tracker creates two Google Forms and a linked Google Sheet
+        in the tracker owner's Google Drive. It records daily pain and
+        interference ratings, personal observations about activities, and
+        brief reports of pain episodes, intensity, and lower-back or buttock
+        location. The Sheet creates understandable summaries and charts.
+      </p>
+      <p>
+        The tracker is for personal symptom recording. It does not diagnose a
+        condition, recommend treatment, replace professional care, send
+        emergency alerts, or monitor entries in real time.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Where information stays</h2>
+      <p>
+        Tracker files and entries remain in Google Forms, Sheets, Drive, and
+        Apps Script resources controlled by the deployment owner. The
+        application has no separate developer database, advertising service, or
+        third-party analytics connection. The source-code maintainer does not
+        automatically receive tracker entries or Google account data.
+      </p>
+      <a class="action" href="privacy.html">Read the privacy policy</a>
+    </section>
+
+    <section class="card">
+      <h2>Know the operator before authorizing</h2>
+      <p>
+        <strong>Operator:</strong> Lars<br>
+        <strong>Support and privacy contact:</strong>
+        <a href="mailto:supreme-aide-awry@duck.com">supreme-aide-awry@duck.com</a>
+      </p>
+      <p>
+        Each production deployment must identify its responsible person or
+        organization and monitored support contact on the Google OAuth consent
+        screen and on the domain hosting these pages. Do not authorize if the
+        app name is not <strong>Personal Pain Tracker</strong>, the operator is
+        missing or unexpected, the privacy-policy domain does not match the
+        deployment, or the requested permissions differ from the policy.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Google permissions</h2>
+      <p>
+        The application asks for access to the tracker owner's Google Sheets,
+        Forms, and Drive so it can build and organize the tracker. It also asks
+        to manage an optional daily trigger and send a neutral reminder email.
+        It does not read Gmail, use Google Calendar, or request Google profile
+        or account-email access.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Personal Pain Tracker · Homepage reviewed July 29, 2026 ·
+    <a href="privacy.html">Privacy</a>
+  </footer>
+</body>
+</html>
